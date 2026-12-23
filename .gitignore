@@ -1,0 +1,25 @@
+# --- Dependencies ---
+node_modules/
+
+# --- Personal / generated media (NEVER commit) ---
+# Working folder for per-video inputs and outputs.
+# `workspace/*` (not `workspace/`) so .gitkeep can be re-included below.
+workspace/*
+!workspace/.gitkeep
+output/
+audio/
+images/*.jpeg
+images/*.jpg
+images/*.png
+*.mp4
+*.mp3
+*.wav
+*.webm
+timestamps.json
+whisper_raw.json
+
+# --- Secrets & OS junk ---
+.env
+__pycache__/
+.DS_Store
+Thumbs.db

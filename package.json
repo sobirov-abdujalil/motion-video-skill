@@ -1,0 +1,20 @@
+{
+  "name": "motion-video-skill",
+  "version": "1.0.0",
+  "description": "Universal AI motion-video agent skill: Create & Enhance modes, coded GSAP/SVG motion graphics, EN Edge TTS + UZ forced alignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "sobirov-abdujalil",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "gsap": "^3.15.1",
+    "lucide": "^1.95.0",
+    "playwright-core": "^1.66.1"
+  }
+}

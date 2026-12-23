@@ -1,0 +1,157 @@
+[00:00.00 - 00:00.72] Tasavur qilin.
+[00:00.90 - 00:04.90] Bugün qolingizge kutulmaganda bir milyon som qoşumche pul kelib çüşte.
+[00:05.20 - 00:06.92] Xoş, birinci bolib nama qilasiz.
+[00:07.52 - 00:11.14] Albatta, darhal xam pulini yaastik astagi yasharip qoyimaisiz.
+[00:11.38 - 00:14.14] Bir qismini, masalan, saks kuz yüz min somini,
+[00:14.48 - 00:18.14] dokange, bazarge, kim kechak yaki kafege sarflaysiz.
+[00:18.58 - 00:20.42] Qolgen iki yüz min somini isa,
+[00:20.76 - 00:23.86] qarakungi yaki kettibir maksad ucun alip qoyasiz.
+[00:24.06 - 00:25.48] Yani, jamgarasiz.
+[00:26.04 - 00:26.80] Endi oilab qorin.
+[00:27.00 - 00:29.24] Siz ning manashu addi qararingiz,
+[00:29.24 - 00:33.14] buton basli memlekat iqtisadiatini qandaiqlip harrakat ki keltarada.
+[00:33.32 - 00:37.82] Bugun biz aynan shuna, istimalki ve jamgarishke maillik,
+[00:38.00 - 00:42.42] hamda multiplicator samarasana addi khayati tildi korub çikhamis.
+[00:43.02 - 00:45.10] Avala, asasi qaidadan basliyemis.
+[00:45.58 - 00:50.50] Kharkandai insanning, ya ki ailaning salglarden ki yin qolada qaladigyan saaf daramada,
+[00:50.70 - 00:52.24] faqat iki jage ketada.
+[00:52.62 - 00:56.74] Ya yish-ičish ve kharajatlarga, bu istimalki, yani c,
+[00:57.02 - 00:59.00] ya ki kelecaki alub qoyulada.
+[00:59.24 - 01:01.22] Bu, jamgarma, yani S.
+[01:01.72 - 01:02.42] Başka yol yok.
+[01:02.80 - 01:04.26] Shunin uchun iqtisadiadda,
+[01:04.68 - 01:08.48] iqtiyari daramat teng istemal koshilgan jamgarma dhe baitilada.
+[01:08.88 - 01:10.94] Lekin bu yirda qızıq bir halat bar.
+[01:11.32 - 01:14.96] Aytailik, bu ay umuman daramat ingiz nolge teng bolde.
+[01:15.20 - 01:16.78] İşlam ad ingiz, pul keel made.
+[01:17.16 - 01:19.84] Xoş, shunda harajat ingiz ham nol bolad ima?
+[01:20.24 - 01:20.68] Yok.
+[01:21.20 - 01:23.80] Barabar nan yi shingiz, su içi shingiz,
+[01:24.12 - 01:25.82] kamunal tolaularini tola shingiz kerek.
+[01:26.24 - 01:28.56] Manashu, daramat nol bolganda ham
+[01:28.56 - 01:32.88] qilinashi shart bolgan minimal kharajatlar aftanom istemal deyil ade.
+[01:33.02 - 01:36.76] Adem bune eski jemgarmasadan ya ki karz khasabagi qaplayda.
+[01:37.24 - 01:39.62] Enda maiyillik digan chunche ge otamiz.
+[01:40.00 - 01:41.46] Bu qorqanjli termine mas.
+[01:41.68 - 01:44.24] Maiyillik bu shunche ki ademning adeta.
+[01:44.46 - 01:49.22] Pulkelgan da unin neche faizini sarflayda ve neche faizini alup qoyada.
+[01:49.58 - 01:51.46] Iqtisatçilar bune ikkige bolishada.
+[01:51.86 - 01:57.86] Birinci se, ortache maiyillik, yani jame daramadengiz ning umumi qismana qandai taqsimlashengiz.
+[01:57.86 - 02:00.72] Masalan, aegi 5 milyon som tapasiz
+[02:00.72 - 02:02.58] və tort milyonini sərflaysiz.
+[02:02.88 - 02:06.74] Demak, siz daramadengizni 80 faizini istemal qil yapsiz,
+[02:07.14 - 02:08.76] 20 faizini camqari yapsiz.
+[02:09.26 - 02:12.12] İkkinçisi və en muhimi çekli maillik.
+[02:12.44 - 02:14.44] Bu, košimče digan mananı berada.
+[02:14.84 - 02:16.22] Bayagi misalimizgi qaytaylik.
+[02:16.50 - 02:18.42] Ailigengiz 1 milyon somgi aşdi.
+[02:18.76 - 02:22.66] Siz şu košimče 1 milyondan 800 mingini sərfladengiz
+[02:22.66 - 02:24.64] və 200 mingini alip qoydengiz.
+[02:24.64 - 02:31.16] Demak, siznin istemalga čekli mailligingiz qisqaça MPC 0.8 geteng.
+[02:31.56 - 02:36.64] Camgarishke čekli mailligingiz, yani MPS esa 0.2 geteng.
+[02:37.02 - 02:41.66] Etibar berin, 0.8 košilgen 0.2 teeng 1.
+[02:42.08 - 02:43.44] Bu, ozgarmaz qanun.
+[02:43.64 - 02:50.68] Istemalga maillik və camgarishke maillik yigindisi daima 1ge, yani 100 faizge teeng bolada.
+[02:50.68 - 02:54.40] Çünki bir som qoşumca daramatinin bir qısmını işlet sengiz,
+[02:54.76 - 02:57.80] qolgan qısmı avtomatik ravişte camgarmagi aylanadı.
+[02:58.24 - 03:01.14] Demak bu iki tüşünce bir-birgi tezkara bağlangan.
+[03:01.56 - 03:06.10] Adamlar qançalik kop harajat qilishgi utsa, camgarma şunçalik kemayadı.
+[03:06.52 - 03:09.76] Va aksince, adamlar pulunu kopraq yigishni başlasa,
+[03:10.08 - 03:13.30] dokollardagi savda, yani istemol sekinlashadi.
+[03:13.86 - 03:17.54] Endi en qızıq qısımge, multiplicator samarasi ge kelamiz.
+[03:17.96 - 03:20.60] Multiplicator sözü ingilistilidan alingen bolib,
+[03:20.68 - 03:23.00] KUPAYTRUCHE DIGAN MANAN ANGLETADA.
+[03:23.16 - 03:26.62] BUNA SIKHRLI KUPAYISH DIP TASAVUR QIL SANGISKAM BOLADA.
+[03:26.94 - 03:33.78] ÇUNKI IKTISADYADKI KRITILGAN BITTE KİÇIK KHARRAJAT YAKUNIDA OZIDAN BIR NEĞCHA BARABAR KETTE BAILIK YARATADA.
+[03:33.98 - 03:35.52] BUNA SIR JUDO AADDEE.
+[03:35.88 - 03:40.06] IKTISADYADTA BIR KISHININ KHARRAJATI BASHKA BIR KISHININ DIRAMADADADAR.
+[03:40.44 - 03:43.40] KILING BUNA CHQIQI KHYAT ZANJARI MISALIDA KURAMIS.
+[03:43.58 - 03:44.56] TASAVUR QILING.
+[03:44.56 - 03:47.56] Ademlärnin istemalgi mailligi 80 faiz.
+[03:47.84 - 03:49.72] Camgariši isi 20 faiz.
+[03:50.16 - 03:54.92] Davlät yangi kattı yol kuruş uçun iqtisadiatke 100 milyard sum kiritdi.
+[03:55.42 - 03:56.28] Birinci basqıç.
+[03:56.68 - 04:01.36] Kuruluş firması və işçilər bu 100 milyard sumini daramat sıfatida aldı.
+[04:01.84 - 04:02.74] İkinci basqıç.
+[04:03.10 - 04:05.64] Kuruluşlar bu pulini sandıqda saklab otirmaydı.
+[04:06.06 - 04:14.22] Ular algan pulinin 80 faizini, yani 80 milyard sumini azıq auqat, kiim, telefon və xizmatlarge sərflaydı.
+[04:14.56 - 04:16.80] Qalgan yigirma milyardini camqarada.
+[04:17.26 - 04:18.22] Uchinci basqıç.
+[04:18.72 - 04:23.70] Dokan egələri, dexqanlar və sərtaraşlar qoliga 80 milyard sum çüçdü.
+[04:24.12 - 04:25.80] Endi bu ularinin daraamadı.
+[04:26.20 - 04:33.12] Ular xam öz nabatıda bu pulinin 80 faizini, yani 64 milyard sumini başqa nərsələrge işlətədi.
+[04:33.42 - 04:35.56] 16 milyardı camqarmage ketədi.
+[04:36.12 - 04:36.98] Tortinci basqıç.
+[04:36.98 - 04:45.18] Kengi adamlar algan 64 miliard somnin 80 faizini, 51 būtun 2 miliard somini yana bazargi alip çikada.
+[04:45.64 - 04:46.30] Koreyapsiz mi?
+[04:46.70 - 04:55.38] Bitti pul qoldan qolgi otib, hər safar bras kemayib, lakin yangi savda, yangi maaş və yangi daramat yaratib aylana verada.
+[04:55.74 - 05:01.68] Bu zancir ahirge çe barib, barca baskçilardegi pullarini koshib çixsangiz, khanche boladi de boyleysiz?
+[05:01.68 - 05:04.70] Davlat atagi 100 miliard som kirit kenida.
+[05:04.90 - 05:11.28] Lekin memlekat iqtisadiatida naq 500 miliard somlik qošimča daramat va maqsulat paida bolida.
+[05:11.68 - 05:16.30] Mana shu 5 barabar osishni bir saniyada khsabla shu chun addi formula bar.
+[05:16.68 - 05:20.18] K, ting, bir bolingan bir, minus M, P, C.
+[05:20.58 - 05:23.72] Ya ki ing asana, bir bolingan M, P, S.
+[05:24.16 - 05:29.26] Bizni misalda adamlar yigirma faizini, yani nol buton iki qismini jamgarida.
+[05:29.50 - 05:31.52] Birna nol buton ikige bolsak.
+[05:31.68 - 05:33.60] Natija Rapparasa 5 chikadi.
+[05:33.78 - 05:35.48] Demak, Multiplicator 5.
+[05:36.10 - 05:39.56] Indi qaren, agar adamlar qorqib qalib sarflash ornigi
+[05:39.56 - 05:43.00] yarmini, ellik faizini jamgarishini baslasi, nima boladi?
+[05:43.22 - 05:45.54] Birini 0,5 ke bolamiz.
+[05:45.74 - 05:47.04] Natija 2 chikadi.
+[05:47.46 - 05:51.24] Yani, davlat kiritken 100 milyard som 500 milyard emas,
+[05:51.44 - 05:53.68] atigi 200 milyard som bolib aylanadi.
+[05:54.10 - 05:55.56] Demak, qayda anik.
+[05:55.78 - 05:57.96] Adamlar pulini qanchalik kop sarflase,
+[05:58.24 - 06:00.32] Multiplicator 6xalik kette boladi
+[06:00.32 - 06:02.98] və iqtisadiat şun çalik tiz janlənadi.
+[06:03.34 - 06:05.86] Aksinca, xamma puluni yigib utara versi,
+[06:06.12 - 06:08.76] bazar sekin lashadi və mulciplikatir kiçik lashadi.
+[06:09.26 - 06:13.78] Xoş, bularning barčasib bizning Uzbekistan iqtisadiatıda qanda işleydi.
+[06:14.36 - 06:19.02] Mamlakatimizda adamlarning kundalik iqtiyajlarge sarfedigyan uluşi anca yuqara.
+[06:19.36 - 06:24.48] Orta çahsabta, akhali daramadinin 70-75 faizini istemalge yonaltaradi.
+[06:24.70 - 06:27.24] Tachminan, 25 faizini isa jamgaradi.
+[06:27.24 - 06:36.08] Bu, shun angletadi ki, bizda istemalge chekli maillik 0,75, jamgarishke chekli maillik esa 0,25 atrafida.
+[06:36.58 - 06:38.16] Endi, formulagi salib koramiz.
+[06:38.58 - 06:41.80] Birne 0,25 ke bolsak, tord chikadi.
+[06:42.30 - 06:47.02] Yani, nazari cihatdan Uzbekistan'da yolkurulish, maktab, zavod,
+[06:47.20 - 06:50.16] ya ki kichik bizneske tikilgan xar bir milyard som,
+[06:50.50 - 06:55.32] zancirli reakciya arqali, yalpa içki maqsulatını tord milyard somgeche aşirishi mumkün.
+[06:55.32 - 07:01.32] Lekin, reyal khayatta bitti muxum tosik bar. Iqtisadchilar bune sızıp çıqış de batashada.
+[07:01.76 - 07:07.18] Tasawur qilin, kuruchi işçi algan maaşıge mahali alma ya ki mahali kiim emas,
+[07:07.40 - 07:11.60] balki çe telde işlep çıqarılgan qimmat telefon ya ki masina satub aldı.
+[07:11.98 - 07:13.24] Shupaytta nima boladi.
+[07:13.64 - 07:18.22] Ushapul biznin mamlakatimiz zanjiridan uzulip, çe tel iqtisadiyatıge çıqıp getadı.
+[07:18.58 - 07:22.86] Yani, upul başqa davlettegi multiplikatorna aylantiradı. Bizniki ne emas.
+[07:22.86 - 07:30.42] Khud dushunday, saliklar vay yastik astada haraketsiz yadgan naqt pullar xam multiplicator kuchini bras pasaytiradi.
+[07:30.94 - 07:34.48] Yukaradagilardan kelib çikip, uçta anik khulasakilishimiz mumkün.
+[07:34.96 - 07:41.46] Birinciden, istimal vaj jamgarma bir tanganin ikki tamani kabidir, bira aşsa ikkincisi kem ayadi.
+[07:41.86 - 07:50.00] İkinciden, multiplicator samarasut fayli iqtisadiatki kiritilgen harbir togru haracat, uzadan bir neche barabar katta fayda keltiradi.
+[07:50.00 - 07:54.90] 3. Uzbekistan'da adamlarinin istimal talabı yukarı bolgani sababli,
+[07:55.08 - 07:59.60] iqtisadi os işini tezlaştırışta bu meqanizm juda küçlii qural xisablanadi.
+[08:00.02 - 08:02.04] Endi, buning üçün nama qilish gerek?
+[08:02.32 - 08:04.82] Degyan savalgi uçta amali taklif beramiz.
+[08:05.22 - 08:09.46] 1. Akhalini qolidagi boj pullarini yastıq astadan çikarip,
+[08:09.66 - 08:13.62] işançlii bank amanatları ve kapital bazara arqali tadbirkarlikke,
+[08:13.80 - 08:15.98] yani işlab çikarışke yöneltirish.
+[08:16.40 - 08:19.36] 2. Akhalini qolidagi boj pullarini yastıq astadan çikarip,
+[08:19.36 - 08:22.28] Sifatli maxalli maxsulatlarını kopaytirish
+[08:22.28 - 08:25.74] va import ornani basuji bizneslərini qollab quvatilash.
+[08:26.20 - 08:27.02] 3. Təklif
+[08:27.02 - 08:30.36] Dəvlət məbləqlərini kopraq, talim, infratuzulma
+[08:30.36 - 08:33.42] va zamanavi texnologiyalar kəbi uzaq muddatli
+[08:33.42 - 08:36.28] en yuqara nəticə berədigen saha lərge tikish.
+[08:36.80 - 08:38.52] Darsimizni mustahkəmləş üçün esə,
+[08:38.62 - 08:40.20] sizge üçtə saval qaldirəmən.
+[08:40.58 - 08:41.32] 1. Saval
+[08:41.32 - 08:43.54] Nəmə üçün, adəmin istəymalge
+[08:43.54 - 08:46.42] va cəmqarışke çəkli maillikləri yığındısı
+[08:46.42 - 08:48.04] daima birgətəyng bolədi.
+[08:48.04 - 08:48.76] 2.
+[08:49.32 - 08:54.84] Əgər cəmiyyətta adamlər daramadinin 20 faizini cəmgarib, 80 faizini sərfləsə,
+[08:55.22 - 08:57.30] multiplikator kəifəsiyyənti necə bolədi
+[08:57.30 - 09:01.64] və 100 milyard səm iqtisadiyatki cəmə qanča daramad yaratədi?
+[09:01.86 - 09:02.26] 3.
+[09:02.56 - 09:08.34] Əgər adamlər məxalli tavarlar ornəgi koprak imprt məxsulatlarini satıb alışnı başləsə,
+[09:08.70 - 09:12.86] mamləkət içi dəgi multiplikator samarası qanday ozgarədi və nəmə uçun?
+[09:13.12 - 09:15.34] Itibarengiz uçun, kətta rachmət.
